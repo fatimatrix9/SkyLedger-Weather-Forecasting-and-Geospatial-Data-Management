@@ -1,0 +1,2 @@
+# Install the backend dependencies from the repository root.
+-r backend/requirements.txt
